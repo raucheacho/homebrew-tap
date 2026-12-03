@@ -11,23 +11,23 @@ class Lorag < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/raucheacho/lorag/releases/download/v0.1.9/lorag_0.1.9_darwin_arm64.tar.gz"
-      sha256 "0e4a68d56387e88521eedabdb5151c296c4b8ae6a8d716139d87a63730e56eb3"
+      url "https://github.com/raucheacho/lorag/releases/download/v0.1.10/lorag_0.1.10_darwin_arm64.tar.gz"
+      sha256 "35b9d56724c721351c770fc3e45d40d617d9b034a601e0bfc00ab97e93c001dd"
     end
     on_intel do
-      url "https://github.com/raucheacho/lorag/releases/download/v0.1.9/lorag_0.1.9_darwin_amd64.tar.gz"
-      sha256 "5ecc3cc98daf89ffa01818c9822e86b4c6d3ee8cfb095e2ee0a6d5301278d6cb"
+      url "https://github.com/raucheacho/lorag/releases/download/v0.1.10/lorag_0.1.10_darwin_amd64.tar.gz"
+      sha256 "2568dc132ada135fe4bdaa999facc4c63ddd97d5487db3124bcea5a0f3c8ada9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/raucheacho/lorag/releases/download/v0.1.9/lorag_0.1.9_linux_arm64.tar.gz"
-      sha256 "5744e022f9c1504ced29a185777c8d8ac973cd1d9b4c767912797854f0d6a80b"
+      url "https://github.com/raucheacho/lorag/releases/download/v0.1.10/lorag_0.1.10_linux_arm64.tar.gz"
+      sha256 "bc173885a7af78179e5598fc3279652ea9d73d33e796f81d18aefafbfa896213"
     end
     on_intel do
-      url "https://github.com/raucheacho/lorag/releases/download/v0.1.9/lorag_0.1.9_linux_amd64.tar.gz"
-      sha256 "d0bacd9d8881028b324849e106b3a0c140553f71bc93ea6090e45f0063563bfc"
+      url "https://github.com/raucheacho/lorag/releases/download/v0.1.10/lorag_0.1.10_linux_amd64.tar.gz"
+      sha256 "28fdd5812042ec8ecae5972047750e3f9365f97ce3b550e04c0f036805a0ef62"
     end
   end
 
